@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background: linear-gradient(45deg, red, blue);
+}
+
+.counter {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.counter p {
+    font-size: 50px;
+}
+
+.counter button {
+    width: 125px;
+    height: 25px;
+    box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.341);
+    margin-top: 10px;
+    border-radius: 5px;
+    background: linear-gradient(45deg, blue, red);
+}
